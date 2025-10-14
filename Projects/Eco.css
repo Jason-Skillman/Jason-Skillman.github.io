@@ -120,7 +120,6 @@
   .u-section-2 .u-btn-2 {
     margin-top: 20px;
     margin-left: 180px;
-    margin-bottom: initial;
   }
 }
 
@@ -141,7 +140,6 @@
   }
 
   .u-section-2 .u-btn-2 {
-    margin-bottom: 60px;
     margin-left: 0;
   }
 }
@@ -216,7 +214,7 @@
 
 @media (max-width: 575px) {
   .u-section-4 .u-sheet-1 {
-    min-height: 386px;
+    min-height: 366px;
   }
 
   .u-section-4 .u-video-1 {
@@ -439,7 +437,6 @@
   .u-section-6 .u-btn-2 {
     margin-top: 20px;
     margin-left: 254px;
-    margin-bottom: initial;
   }
 }
 
@@ -460,7 +457,6 @@
   }
 
   .u-section-6 .u-btn-2 {
-    margin-bottom: 60px;
     margin-left: 34px;
   }
 }
@@ -524,6 +520,10 @@
 }
 
 @media (max-width: 575px) {
+  .u-section-7 .u-sheet-1 {
+    min-height: 366px;
+  }
+
   .u-section-7 .u-image-1 {
     width: 340px;
     height: 186px;
@@ -574,7 +574,7 @@
 
 @media (max-width: 575px) {
   .u-section-8 .u-sheet-1 {
-    min-height: 403px;
+    min-height: 463px;
   }
 
   .u-section-8 .u-text-1 {
@@ -583,6 +583,7 @@
 
   .u-section-8 .u-text-2 {
     width: 340px;
+    margin-bottom: 60px;
   }
 }.u-section-9 .u-sheet-1 {
   min-height: 1797px;
@@ -722,12 +723,13 @@
 
 @media (max-width: 575px) {
   .u-section-9 .u-sheet-1 {
-    min-height: 2622px;
+    min-height: 2678px;
   }
 
   .u-section-9 .u-gallery-1 {
     width: 340px;
     height: 2501px;
+    margin-top: 61px;
   }
 
   .u-section-9 .u-gallery-item-14 {
@@ -736,7 +738,7 @@
   }
 
   .u-section-9 .u-gallery-item-15 {
-    margin-bottom: 59px;
+    margin-bottom: 60px;
     margin-top: 0;
   }
 }
