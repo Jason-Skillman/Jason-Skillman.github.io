@@ -50,12 +50,15 @@
 
 @media (max-width: 575px) {
   .u-section-1 .u-shape-1 {
-    width: 340px;
-    margin-top: 248px;
+    height: 213px;
+    margin-top: 288px;
+    margin-right: initial;
+    margin-left: initial;
+    width: auto;
   }
 
   .u-section-1 .u-text-1 {
-    margin-top: -160px;
+    margin-top: -194px;
   }
 
   .u-section-1 .u-text-2 {
@@ -894,6 +897,14 @@
 }
 
 @media (max-width: 575px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 417px;
+  }
+
+  .u-section-3 .u-gallery-1 {
+    height: 206px;
+  }
+
   .u-section-3 .u-carousel-thumbnail-1 {
     width: 15px;
     height: 15px;
@@ -1093,10 +1104,11 @@
 
 @media (max-width: 575px) {
   .u-section-4 .u-sheet-1 {
-    min-height: 1418px;
+    min-height: 100vh;
   }
 
   .u-section-4 .u-gallery-1 {
+    margin-bottom: 60px;
     height: 1060px;
     width: 340px;
   }
