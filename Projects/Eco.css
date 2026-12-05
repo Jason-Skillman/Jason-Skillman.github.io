@@ -223,6 +223,11 @@
     margin-right: initial;
     margin-left: initial;
   }
+
+  .u-section-4 .embed-responsive-1 {
+    left: -39%;
+    top: -39%;
+  }
 }.u-section-5 .u-sheet-1 {
   min-height: 400px;
   margin-bottom: 0;
